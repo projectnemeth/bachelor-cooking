@@ -33,7 +33,6 @@
     <nav class="nav" aria-label="Main">
       <a href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a>
       <a href="/bachelorcooking101/"{{ if eq .RelPermalink "/bachelorcooking101/" }} aria-current="page"{{ end }}>About</a>
-      <a href="/contact/"{{ if eq .RelPermalink "/contact/" }} aria-current="page"{{ end }}>Contact</a>
       <form class="nav-search" action="/search/" method="get" role="search">
         <label class="sr" for="top-q">Search</label>
         <input id="top-q" type="search" name="q" placeholder="Search…">

@@ -6,7 +6,7 @@ This is the static version of [bachelorcooking.us](https://bachelorcooking.us). 
 
 - 103 recipes and posts are in `content/posts/`, one Markdown file each.
 - Photos are in `static/wp-content/uploads/`, at the same paths they had on WordPress.
-- Every old URL still works: recipes, `/category/…`, `/tag/…`, `/contact/` and the About page. `static/_redirects` sends old feeds, sitemaps, author pages, login pages and resized-image links to their new homes.
+- Every old URL still works: recipes, `/category/…`, `/tag/…` and the About page. `static/_redirects` sends old feeds, sitemaps, author pages, login pages and resized-image links to their new homes.
 
 ## Adding a recipe
 
@@ -39,7 +39,6 @@ The homepage **Popular** tab lists the recipes in `data/popular.yaml`. To change
 
 The settings are in `hugo.toml`:
 
-- `contactEmail` is the email shown on the Contact page. Leave it empty to hide it.
 - `adsenseClient` and `adsenseSlot` are the Google AdSense ads carried over from WordPress. Set `adsenseClient = ""` to turn ads off.
 
 ## Hosting (Cloudflare Pages)

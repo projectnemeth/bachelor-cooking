@@ -11,6 +11,7 @@
 /wp-admin/* / 301
 /author/* /bachelorcooking101/ 301
 /about/ /bachelorcooking101/ 301
+/contact/ / 301
 
 # Feeds and sitemaps
 /feed/ /index.xml 301
