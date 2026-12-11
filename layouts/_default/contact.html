@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="post">
+  <h1 class="post-title">{{ .Title }}</h1>
+  <div class="content">
+    {{ .Content }}
+    {{ with site.Params.contactEmail }}<p class="contact-email">Email us at <a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+  </div>
+</article>
+{{ end }}

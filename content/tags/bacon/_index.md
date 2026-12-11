@@ -1,0 +1,4 @@
+---
+title: "Bacon"
+slug: "bacon"
+---

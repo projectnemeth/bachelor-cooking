@@ -1,0 +1,18 @@
+<aside class="sidebar" id="sidebar">
+  <form class="side-search" action="/search/" method="get" role="search">
+    <label class="sr" for="side-q">Search recipes</label>
+    <input id="side-q" type="search" name="q" placeholder="Search recipes">
+  </form>
+  <section class="widget">
+    <h2>Recent Recipes</h2>
+    <ul>{{ range first 5 (where site.RegularPages "Section" "posts") }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  </section>
+  <section class="widget">
+    <h2>Categories</h2>
+    <ul>{{ range site.Taxonomies.categories.Alphabetical }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>{{ end }}</ul>
+  </section>
+  <section class="widget">
+    <h2>Tags</h2>
+    <div class="tagcloud">{{ range site.Taxonomies.tags.Alphabetical }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>{{ end }}</div>
+  </section>
+</aside>

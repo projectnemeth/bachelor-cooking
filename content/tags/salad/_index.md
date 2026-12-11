@@ -1,0 +1,4 @@
+---
+title: "Salad"
+slug: "salad"
+---

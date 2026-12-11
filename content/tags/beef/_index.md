@@ -1,0 +1,4 @@
+---
+title: "Beef"
+slug: "beef"
+---

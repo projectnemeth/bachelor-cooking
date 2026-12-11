@@ -1,0 +1,4 @@
+---
+title: "Rice"
+slug: "rice"
+---

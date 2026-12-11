@@ -1,0 +1,4 @@
+---
+title: "BBQ"
+slug: "bbq"
+---

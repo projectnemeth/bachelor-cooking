@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1 class="page-title">{{ if eq .Kind "term" }}{{ if eq .Type "categories" }}Category: {{ else }}Tag: {{ end }}{{ end }}{{ .Title }}</h1>
+{{ partial "grid.html" .Paginator.Pages }}
+{{ partial "pager.html" . }}
+{{ end }}

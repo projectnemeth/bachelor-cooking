@@ -1,0 +1,4 @@
+---
+title: "Avocado"
+slug: "avocado"
+---

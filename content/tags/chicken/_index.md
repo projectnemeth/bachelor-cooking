@@ -1,0 +1,4 @@
+---
+title: "Chicken"
+slug: "chicken"
+---

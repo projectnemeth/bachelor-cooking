@@ -1,0 +1,4 @@
+---
+title: "Fried"
+slug: "fried"
+---

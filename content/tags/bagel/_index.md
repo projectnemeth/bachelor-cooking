@@ -1,0 +1,4 @@
+---
+title: "Bagel"
+slug: "bagel"
+---

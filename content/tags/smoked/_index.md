@@ -1,0 +1,4 @@
+---
+title: "Smoked"
+slug: "smoked"
+---

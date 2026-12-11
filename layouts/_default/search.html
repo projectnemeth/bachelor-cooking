@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1 class="page-title">Search Recipes</h1>
+<form class="search-big" action="/search/" method="get" role="search">
+  <label class="sr" for="q">Search recipes</label>
+  <input id="q" type="search" name="q" placeholder="Try “chicken”, “tacos”, “slow cooker”…" autofocus>
+  <button class="btn" type="submit">Search</button>
+</form>
+<p id="search-status" class="search-status" aria-live="polite"></p>
+<div id="search-results" class="grid"></div>
+{{ end }}

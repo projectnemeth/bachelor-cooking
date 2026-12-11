@@ -1,0 +1,4 @@
+{{- with .Params.time }}<span class="m">{{ partial "icon.html" "time" }}{{ . }}</span>{{ end -}}
+{{- with .Params.servings }}<span class="m">{{ partial "icon.html" "user" }}{{ . }}</span>{{ end -}}
+{{- if and (not .Params.time) (not .Params.servings) }}<span class="m">{{ partial "icon.html" "time" }}{{ .Date.Format "January 2, 2006" }}</span>{{ end -}}
+{{- if .Params.featured }}<a class="m feat" href="/category/budget-savers/">{{ partial "icon.html" "star" }}Featured</a>{{ end -}}

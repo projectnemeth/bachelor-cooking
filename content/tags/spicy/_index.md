@@ -1,0 +1,4 @@
+---
+title: "Spicy"
+slug: "spicy"
+---

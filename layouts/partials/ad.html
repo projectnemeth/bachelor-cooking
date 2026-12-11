@@ -1,0 +1,7 @@
+{{- with site.Params.adsenseClient }}
+<aside class="rail">
+  <h2>Sponsored</h2>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ . }}" data-ad-slot="{{ site.Params.adsenseSlot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+{{- end }}

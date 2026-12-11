@@ -1,0 +1,45 @@
+baseURL = "https://bachelorcooking.us/"
+languageCode = "en-us"
+title = "Bachelor Cooking"
+enableRobotsTXT = true
+summaryLength = 40
+
+[params]
+  tagline = "Helping the single guys survive on more than just Ramen Noodles."
+  author = "Andrew Nemeth"
+  # Contact page email. Leave empty to hide the email line.
+  contactEmail = ""
+  # Google AdSense (carried over from WordPress). Set adsenseClient = "" to turn ads off.
+  adsenseClient = "ca-pub-2760449839195751"
+  adsenseSlot = "3815945220"
+  # How many recipes the homepage "Latest" tab shows.
+  homeLatest = 48
+
+[pagination]
+  pagerSize = 24
+
+[permalinks]
+  posts = "/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks.taxonomy]
+  categories = "/category/"
+[permalinks.term]
+  categories = "/category/:slug/"
+  tags = "/tag/:slug/"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.goldmark.renderer]
+  # Keeps the YouTube and Amazon embeds from the old posts working.
+  unsafe = true
+
+[sitemap]
+  changeFreq = "monthly"
+
+[minify]
+  minifyOutput = true

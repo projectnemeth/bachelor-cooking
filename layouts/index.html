@@ -1,0 +1,22 @@
+{{ define "bodyclass" }}home{{ end }}
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+<h1 class="sr">{{ site.Title }}</h1>
+<p class="intro">Welcome to Bachelor Cooking! We help the single guys survive on more than just ramen noodles.</p>
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="t-latest" aria-controls="p-latest" aria-selected="true">{{ partial "icon.html" "pencil" }}Latest</button>
+  <button class="tab" role="tab" id="t-featured" aria-controls="p-featured" aria-selected="false">{{ partial "icon.html" "star" }}Featured</button>
+  <button class="tab" role="tab" id="t-popular" aria-controls="p-popular" aria-selected="false">{{ partial "icon.html" "heart" }}Popular</button>
+</div>
+<section class="panel" role="tabpanel" id="p-latest" aria-labelledby="t-latest">
+  {{ partial "grid.html" (first site.Params.homeLatest $posts) }}
+  <p class="more"><a class="btn" href="/recipes/">See all {{ len $posts }} recipes</a></p>
+</section>
+<section class="panel" role="tabpanel" id="p-featured" aria-labelledby="t-featured" hidden>
+  {{ partial "grid.html" (where $posts "Params.featured" true) }}
+</section>
+<section class="panel" role="tabpanel" id="p-popular" aria-labelledby="t-popular" hidden>
+  {{- $pop := slice }}{{ range site.Data.popular }}{{ with site.GetPage (printf "/posts/%s" .) }}{{ $pop = $pop | append . }}{{ end }}{{ end }}
+  {{ partial "grid.html" $pop }}
+</section>
+{{ end }}

@@ -1,0 +1,9 @@
+<article class="card">
+  <a class="card-img" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- with .Params.image }}<img src="{{ partial "thumb.html" $ }}" alt="" width="600" height="450" loading="lazy" decoding="async">{{ end -}}
+  </a>
+  <div class="card-body">
+    <h2 class="card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <div class="meta">{{ partial "meta.html" . }}</div>
+  </div>
+</article>

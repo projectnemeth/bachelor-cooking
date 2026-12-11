@@ -1,0 +1,4 @@
+---
+title: "Breakfast"
+slug: "breakfast"
+---

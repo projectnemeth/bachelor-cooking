@@ -1,0 +1,4 @@
+---
+title: "Potato"
+slug: "potato"
+---

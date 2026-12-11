@@ -1,0 +1,4 @@
+---
+title: "Eggs"
+slug: "eggs"
+---

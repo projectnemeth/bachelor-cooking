@@ -1,0 +1,4 @@
+{{- /* Card image: uses the small "-thumb" copy when it exists, otherwise the full photo. Pass a page or an image path. */ -}}
+{{- $img := cond (reflect.IsMap .) "" "" -}}
+{{- if eq (printf "%T" .) "string" }}{{ $img = . }}{{ else }}{{ $img = .Params.image | default "" }}{{ end -}}
+{{- with $img }}{{ $t := replaceRE `(\.[A-Za-z]+)$` "-thumb$1" . }}{{ if os.FileExists (printf "static%s" $t) }}{{ $t }}{{ else }}{{ . }}{{ end }}{{ end -}}

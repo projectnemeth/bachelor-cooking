@@ -1,0 +1,5 @@
+{{- $out := slice -}}
+{{- range where site.RegularPages "Section" "posts" -}}
+{{- $out = $out | append (dict "t" .Title "u" .RelPermalink "i" (partial "thumb.html" .) "m" (delimit (slice | append (.Params.time | default "") | append (.Params.servings | default "") | complement (slice "")) " · ") "k" (delimit (slice (delimit (.Params.tags | default slice) " ") (delimit (.Params.categories | default slice) " ")) " ") "b" (.Plain | truncate 600)) -}}
+{{- end -}}
+{{- $out | jsonify -}}

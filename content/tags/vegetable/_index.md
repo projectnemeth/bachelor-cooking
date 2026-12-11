@@ -1,0 +1,4 @@
+---
+title: "Vegetable"
+slug: "vegetable"
+---
