@@ -25,7 +25,7 @@ A bachelor staple is the sandwich. But down in Mexico, the locals make a sandwic
 - Chicken (shredded from a rotisserie chicken)
 - Avocado
 - Queso Fresco (cheese)
-- Chipotle Sauce ([available by the jar for $10+S/H](/contact/ "Contact"))
+- Chipotle Sauce
 
 **Directions:**
 
