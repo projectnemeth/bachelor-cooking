@@ -10,7 +10,7 @@
 {{ define "main" }}
 <article class="post">
   <h1 class="post-title">{{ .Title }}</h1>
-  <div class="meta">{{ partial "meta.html" . }}<button class="m linkish" type="button" onclick="window.print()">{{ partial "icon.html" "print" }}Print</button></div>
+  <div class="meta">{{ partial "meta.html" . }}<button class="m linkish" type="button" data-print>{{ partial "icon.html" "print" }}Print</button></div>
   {{- with .Params.gallery }}
   <figure class="gallery">
     <img class="gallery-main" src="{{ index . 0 }}" alt="{{ $.Title }}" decoding="async">

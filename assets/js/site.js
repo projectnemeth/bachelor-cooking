@@ -37,6 +37,16 @@
     });
   });
 
+  // Print button on recipes (kept out of inline onclick for the Content-Security-Policy)
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { window.print(); });
+  });
+
+  // AdSense: fill each ad slot (kept out of an inline script for the Content-Security-Policy)
+  document.querySelectorAll('ins.adsbygoogle').forEach(function () {
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  });
+
   // Search page (also handles old WordPress ?s= links)
   var results = document.getElementById('search-results');
   if (results) {
